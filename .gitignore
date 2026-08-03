@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Envs
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Outputs (figures, scratch data)
+*.png
+*.pdf
+!docs/**/*.pdf
+scratch/

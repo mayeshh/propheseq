@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "propheseq"
+version = "0.1.0"
+description = "Model-free detection-ceiling analysis for sequencing: split-half reliability, sqrt(r) attenuation bound, and Spearman-Brown coverage extrapolation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Maya Segal" }]
+keywords = ["sequencing", "reliability", "classical-test-theory", "spearman-brown", "methylation"]
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "scipy>=1.9",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.5"]
+io = ["pyarrow>=7"]
+test = ["pytest>=7"]
+all = ["matplotlib>=3.5", "pyarrow>=7", "pytest>=7", "seaborn>=0.12"]
+
+[project.scripts]
+propheseq = "propheseq.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["propheseq*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,15 @@
+name: propheseq
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - pyarrow
+  - seaborn
+  - pytest
+  - pip
+# After `conda env create -f environment.yml`, install the package itself:
+#   conda activate propheseq && pip install -e .
